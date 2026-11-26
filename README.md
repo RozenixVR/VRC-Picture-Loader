@@ -3,14 +3,14 @@
 
 # Download
 The VRC Picture Loader is available via the [Creator Companion](https://vcc.docs.vrchat.com/) as a VPM package!
-###  [⬇️ My VPM / Creator Companion Listing](https://vpm.drblackrat.xyz)
+###  [⬇️ My VPM / Creator Companion Listing](https://vpm.rozenix.com)
 
 For Standalone Unity I still provide a Unity Package with every release.
 
 # Support
 If you have questions / need help feel free to join the support Discord!
 
-#### [DrBlackRat Creations Discord](https://discord.drblackrat.xyz)
+#### [Rozenix Creations Discord](https://discord.rozenix.com)
 
 ## Here are the core features:
 - Download Images from the Web
@@ -143,10 +143,11 @@ It showcases how all 4 ways can / need to be setup, as well as the Tablet Downlo
 
 **Tip: If you want the image to look perfect without lighting having any effect on it, I recommend using `VRChat/Sprites/Default` for the Shader.**
 
-## Credits:
-#### This Asset was made by DrBlackRat:
-https://drblackrat.xyz
+#### This Asset was made by Rozenix:
+
+https://rozenix.com
 
 #### If you like this, feel free to support me on Ko-fi!
-https://ko-fi.com/drblackrat
+
+https://ko-fi.com/rozenix
 
